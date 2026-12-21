@@ -84,7 +84,10 @@ msgid ""
 "Automatic asks for Claude Sonnet, then gpt-6.2-sol. You can pick from the "
 "models of the AI providers under %s. If your model is gone, Automatic takes "
 "over."
-msgstr "Automatisch vraagt om Claude Sonnet, daarna gpt-6.2-sol. Je kunt kiezen uit de modellen van de AI-aanbieders onder %s. Is je model verdwenen, dan neemt Automatisch het over."
+msgstr ""
+"Automatisch vraagt om Claude Sonnet, daarna gpt-6.2-sol. Je kunt kiezen uit "
+"de modellen van de AI-aanbieders onder %s. Is je model verdwenen, dan neemt "
+"Automatisch het over."
 
 #: src/Settings.php:102
 msgid "Settings > Connectors"

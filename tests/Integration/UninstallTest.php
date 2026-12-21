@@ -14,15 +14,25 @@ final class UninstallTest extends \WP_UnitTestCase
     public function test_keeps_settings_only_when_asked(): void
     {
         defined('WP_UNINSTALL_PLUGIN') || define('WP_UNINSTALL_PLUGIN', 'zw-koppen/zw-koppen.php');
-        update_option('zw_koppen_headline_rules', '- Eigen regel.');
+        $settings = [
+            'zw_koppen_model'          => 'openai:gpt-4.1',
+            'zw_koppen_headline_rules' => '- Eigen kopregel.',
+            'zw_koppen_summary_rules'  => '- Eigen samenvattingsregel.',
+        ];
+        foreach ($settings as $option => $value) {
+            update_option($option, $value);
+        }
 
         update_option('zw_koppen_keep_settings', true);
         include dirname(__DIR__, 2) . '/uninstall.php';
-        $this->assertSame('- Eigen regel.', get_option('zw_koppen_headline_rules'));
+        foreach ($settings as $option => $value) {
+            $this->assertSame($value, get_option($option));
+        }
 
         update_option('zw_koppen_keep_settings', false);
         include dirname(__DIR__, 2) . '/uninstall.php';
-        $this->assertFalse(get_option('zw_koppen_headline_rules'));
-        $this->assertNull(get_option('zw_koppen_keep_settings', null));
+        foreach ([...array_keys($settings), 'zw_koppen_keep_settings'] as $option) {
+            $this->assertNull(get_option($option, null), $option);
+        }
     }
 }

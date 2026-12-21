@@ -4,7 +4,7 @@ WordPress plugin that suggests headlines and summaries for posts in the block ed
 
 ## How it works
 
-Open a post and click the light bulb in the top toolbar, or go to ⋮ → Panels. The sidebar has a panel for headlines and one for summaries, each with a button. You get up to five headlines or three summaries. Pick one and it becomes the title or the excerpt. It is saved with the post.
+Open a post and click the light bulb in the top toolbar, or open it from the three-dot menu under Panels. The sidebar has a panel for headlines and one for summaries, each with a button. You get up to five headlines or three summaries. Pick one and it becomes the title or the excerpt. It is saved with the post.
 
 The plugin sends the title, the text and the regions as they are in the editor, so unsaved changes count. The model gets at most 12,000 characters of text.
 
@@ -14,7 +14,7 @@ Anyone who can edit the post can use the sidebar. It only shows on posts, and no
 
 ## Settings
 
-Administrators can pick a model under Settings → Headline suggestions. Automatic asks for `claude-sonnet-5-6` and then `gpt-6.2-sol`. A model you pick yourself is tried first, with those two behind it.
+Administrators can pick a model under Settings > Headline suggestions. Automatic asks for `claude-sonnet-5-6` and then `gpt-6.2-sol`. A model you pick yourself is tried first, with those two behind it.
 
 The same page has the style rules for headlines and summaries, in Dutch. The plugin ships plain default rules. Empty a field and save to get them back. Deleting the plugin removes these settings.
 
@@ -22,12 +22,12 @@ The same page has the style rules for headlines and summaries, in Dutch. The plu
 
 - WordPress 7.2 or higher
 - PHP 8.4 or higher
-- An AI provider under Settings → Connectors with a text model that can answer in JSON, for example the OpenAI or Anthropic provider plugin with a key
+- An AI provider under Settings > Connectors with a text model that can answer in JSON, for example the OpenAI or Anthropic provider plugin with a key
 
 ## Installation
 
 1. Download the latest release from [GitHub Releases](https://github.com/oszuidwest/zw-koppen/releases)
-2. Upload the ZIP file via WordPress Admin → Plugins → Add New → Upload Plugin
+2. Upload the ZIP file via WordPress Admin > Plugins > Add New > Upload Plugin
 3. Activate the plugin
 
 ## Development

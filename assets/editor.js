@@ -22,10 +22,9 @@
 	const fields = { headlines: 'title', summaries: 'excerpt' };
 
 	// One panel per kind: a button, then the suggestions as a choice. The chosen one is the one in the post.
-	function Section( { type, state, suggest } ) {
+	function Section( { type, list = [], error, busy, locked, suggest } ) {
 		const { editPost } = useDispatch( editorStore );
 		const current = useSelect( ( s ) => s( editorStore ).getEditedPostAttribute( fields[ type ] ), [ type ] );
-		const { list = [], error = '', busy = false } = state[ type ] || {};
 		return el(
 			PanelBody,
 			{ title: strings[ type + 'Title' ] },
@@ -36,7 +35,7 @@
 					__next40pxDefaultSize: true,
 					style: { width: '100%', justifyContent: 'center' },
 					isBusy: busy,
-					disabled: Object.values( state ).some( ( s ) => s.busy ),
+					disabled: locked,
 					onClick: () => suggest( type ),
 				},
 				strings[ type ]
@@ -94,10 +93,12 @@
 			}
 		}
 
+		// While one request runs, both buttons wait.
+		const locked = Object.values( state ).some( ( s ) => s.busy );
 		return el(
 			PluginSidebar,
 			{ name: 'zw-koppen', title: strings.panel },
-			Object.keys( fields ).map( ( type ) => el( Section, { key: type, type, state, suggest } ) )
+			Object.keys( fields ).map( ( type ) => el( Section, { key: type, type, ...state[ type ], locked, suggest } ) )
 		);
 	}
 

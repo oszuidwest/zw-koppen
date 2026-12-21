@@ -98,7 +98,7 @@ final class Settings
                                 <?php
                                 printf(
                                     /* translators: %s: link to the Connectors screen */
-                                    esc_html__('Automatic uses Claude Sonnet or gpt-6.2-sol. The list shows the models of the AI providers under %s. If the chosen model is no longer available, WordPress picks another one.', 'zw-koppen'),
+                                    esc_html__('Automatic uses Claude Sonnet, or gpt-6.2-sol. You can pick from the models of the AI providers under %s. If your model is gone, Automatic takes over.', 'zw-koppen'),
                                     '<a href="' . esc_url(admin_url('options-connectors.php')) . '">' . esc_html__('Settings > Connectors', 'zw-koppen') . '</a>'
                                 );
                                 ?>
@@ -112,7 +112,7 @@ final class Settings
                         </tr>
                     <?php endforeach; ?>
                 </table>
-                <p><?php esc_html_e('Empty a field to go back to the default rules. Whatever the rules say, the prompt asks for a place in every headline and summary.', 'zw-koppen'); ?></p>
+                <p><?php esc_html_e('Leave a field empty to use the default rules. The prompt always asks for a place name in headlines and summaries.', 'zw-koppen'); ?></p>
                 <?php submit_button(); ?>
             </form>
         </div>

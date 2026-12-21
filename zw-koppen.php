@@ -3,7 +3,7 @@
  * Plugin Name:       ZuidWest Koppen
  * Plugin URI:        https://github.com/oszuidwest/zw-koppen
  * Description:       AI suggests headlines and summaries for posts in the block editor.
- * Version:           0.0.1
+ * Version:           0.0.2
  * Requires at least: 7.2
  * Requires PHP:      8.4
  * Author:            Streekomroep ZuidWest

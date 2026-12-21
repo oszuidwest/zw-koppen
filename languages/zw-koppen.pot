@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-21T20:12:31+00:00\n"
+"POT-Creation-Date: 2026-12-21T20:29:38+00:00\n"
 "Project-Id-Version: ZuidWest Koppen 0.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
 "X-Domain: zw-koppen\n"
@@ -86,17 +86,25 @@ msgid "Empty a field to go back to the default rules. Whatever the rules say, th
 msgstr ""
 
 #: src/Settings.php:142
-msgid "Suggest headlines"
+msgid "Headlines"
 msgstr ""
 
 #: src/Settings.php:143
-msgid "Suggest summaries"
+msgid "Summaries"
 msgstr ""
 
 #: src/Settings.php:144
-msgid "Click a suggestion to use it."
+msgid "Suggest headlines"
 msgstr ""
 
 #: src/Settings.php:145
+msgid "Suggest summaries"
+msgstr ""
+
+#: src/Settings.php:146
+msgid "Pick a suggestion to use it."
+msgstr ""
+
+#: src/Settings.php:147
 msgid "Something went wrong. Try again."
 msgstr ""

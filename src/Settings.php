@@ -138,11 +138,13 @@ final class Settings
             true
         );
         wp_localize_script('zw-koppen-editor', 'zwKoppen', [
-            'panel'     => __('Headline suggestions', 'zw-koppen'),
-            'headlines' => __('Suggest headlines', 'zw-koppen'),
-            'summaries' => __('Suggest summaries', 'zw-koppen'),
-            'help'      => __('Click a suggestion to use it.', 'zw-koppen'),
-            'error'     => __('Something went wrong. Try again.', 'zw-koppen'),
+            'panel'          => __('Headline suggestions', 'zw-koppen'),
+            'headlinesTitle' => __('Headlines', 'zw-koppen'),
+            'summariesTitle' => __('Summaries', 'zw-koppen'),
+            'headlines'      => __('Suggest headlines', 'zw-koppen'),
+            'summaries'      => __('Suggest summaries', 'zw-koppen'),
+            'help'           => __('Pick a suggestion to use it.', 'zw-koppen'),
+            'error'          => __('Something went wrong. Try again.', 'zw-koppen'),
         ]);
     }
 

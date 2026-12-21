@@ -6,7 +6,7 @@
 	'use strict';
 
 	const { createElement: el, useState } = wp.element;
-	const { Button, Notice, PanelBody } = wp.components;
+	const { Button, Notice, PanelBody, RadioControl } = wp.components;
 	const { select, useDispatch, useSelect } = wp.data;
 	const { PluginSidebar, store: editorStore } = wp.editor;
 
@@ -21,10 +21,47 @@
 	// The post field each kind of suggestion fills.
 	const fields = { headlines: 'title', summaries: 'excerpt' };
 
+	// One panel per kind: a button, then the suggestions as a choice. The chosen one is the one in the post.
+	function Section( { type, state, suggest } ) {
+		const { editPost } = useDispatch( editorStore );
+		const current = useSelect( ( s ) => s( editorStore ).getEditedPostAttribute( fields[ type ] ), [ type ] );
+		const { list = [], error = '', busy = false } = state[ type ] || {};
+		return el(
+			PanelBody,
+			{ title: strings[ type + 'Title' ] },
+			el(
+				Button,
+				{
+					variant: 'secondary',
+					__next40pxDefaultSize: true,
+					style: { width: '100%', justifyContent: 'center' },
+					isBusy: busy,
+					disabled: Object.values( state ).some( ( s ) => s.busy ),
+					onClick: () => suggest( type ),
+				},
+				strings[ type ]
+			),
+			( error || list.length > 0 ) &&
+				el(
+					'div',
+					{ style: { marginTop: '16px' } },
+					error
+						? el( Notice, { status: 'error', isDismissible: false }, error )
+						: el( RadioControl, {
+								label: strings[ type + 'Title' ],
+								hideLabelFromVision: true,
+								help: strings.help,
+								selected: current,
+								options: list.map( ( text ) => ( { label: text, value: text } ) ),
+								onChange: ( text ) => editPost( { [ fields[ type ] ]: text } ),
+						  } )
+				)
+		);
+	}
+
 	// Kept above the sidebar, which unmounts its contents when another panel opens.
 	function Suggestions() {
-		const { editPost } = useDispatch( editorStore );
-		const [ state, setState ] = useState( { type: '', list: [], error: '', busy: false } );
+		const [ state, setState ] = useState( {} );
 		// "Edit original" on a synced pattern switches the editor to the pattern in place.
 		const isPost = useSelect( ( s ) => s( editorStore ).getCurrentPostType() === 'post', [] );
 		if ( ! isPost ) {
@@ -34,7 +71,8 @@
 		async function suggest( type ) {
 			const editor = select( editorStore );
 			const yoast = select( 'yoast-seo/editor' );
-			setState( { type, list: [], error: '', busy: true } );
+			const set = ( value ) => setState( ( old ) => ( { ...old, [ type ]: value } ) );
+			set( { busy: true } );
 			try {
 				const list = await wp.apiFetch( {
 					path: '/wp-abilities/v1/abilities/zw-koppen/suggest/run',
@@ -50,59 +88,16 @@
 						},
 					},
 				} );
-				setState( { type, list, error: '', busy: false } );
+				set( { list } );
 			} catch ( error ) {
-				setState( { type, list: [], error: error.message || strings.error, busy: false } );
+				set( { error: error.message || strings.error } );
 			}
 		}
 
 		return el(
 			PluginSidebar,
 			{ name: 'zw-koppen', title: strings.panel },
-			el(
-				PanelBody,
-				null,
-				el(
-					'div',
-					{ style: { display: 'flex', flexDirection: 'column', gap: '8px' } },
-					Object.keys( fields ).map( ( type ) =>
-						el(
-							Button,
-							{
-								key: type,
-								variant: 'primary',
-								style: { justifyContent: 'center' },
-								isBusy: state.busy && state.type === type,
-								disabled: state.busy,
-								onClick: () => suggest( type ),
-							},
-							strings[ type ]
-						)
-					)
-				),
-				state.error && el( Notice, { status: 'error', isDismissible: false }, state.error ),
-				state.list.length > 0 && el( 'p', null, strings.help ),
-				state.list.length > 0 &&
-					el(
-						'ol',
-						null,
-						state.list.map( ( text ) =>
-							el(
-								'li',
-								{ key: text },
-								el(
-									Button,
-									{
-										variant: 'link',
-										style: { textAlign: 'left' },
-										onClick: () => editPost( { [ fields[ state.type ] ]: text } ),
-									},
-									text
-								)
-							)
-						)
-					)
-			)
+			Object.keys( fields ).map( ( type ) => el( Section, { key: type, type, state, suggest } ) )
 		);
 	}
 

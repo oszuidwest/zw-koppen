@@ -16,7 +16,7 @@ Anyone who can edit the post can use the sidebar. It only shows on posts, and no
 
 Administrators can pick a model under Settings > Headline suggestions. Automatic asks for `claude-sonnet-5-6` and then `gpt-6.2-sol`. A model you pick yourself is tried first, with those two behind it.
 
-The same page has the style rules for headlines and summaries, in Dutch. The plugin ships plain default rules. Empty a field and save to get them back. Deleting the plugin removes these settings.
+The same page has the style rules for headlines and summaries, in Dutch. The plugin ships plain default rules. Empty a field and save to get them back. Deleting the plugin removes the model and the rules, unless you tick "Keep the model and rules when the plugin is deleted" on the same page.
 
 ## Requirements
 

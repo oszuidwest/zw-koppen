@@ -25,6 +25,9 @@ final class Settings
 
     public const RULES = ['headlines' => 'zw_koppen_headline_rules', 'summaries' => 'zw_koppen_summary_rules'];
 
+    /** When set, uninstall.php leaves the settings in place. */
+    public const KEEP = 'zw_koppen_keep_settings';
+
     private const PAGE = 'zw-koppen';
 
     private const DEFAULT_RULES = [
@@ -60,6 +63,7 @@ final class Settings
         foreach (self::RULES as $option) {
             register_setting(self::PAGE, $option, ['sanitize_callback' => 'sanitize_textarea_field']);
         }
+        register_setting(self::PAGE, self::KEEP, ['type' => 'boolean', 'sanitize_callback' => 'rest_sanitize_boolean']);
     }
 
     /**
@@ -111,6 +115,15 @@ final class Settings
                             <td><textarea id="<?php echo esc_attr($option); ?>" name="<?php echo esc_attr($option); ?>" rows="8" class="large-text"><?php echo esc_textarea(self::rules($type)); ?></textarea></td>
                         </tr>
                     <?php endforeach; ?>
+                    <tr>
+                        <th scope="row"><?php esc_html_e('Delete plugin', 'zw-koppen'); ?></th>
+                        <td>
+                            <label for="<?php echo esc_attr(self::KEEP); ?>">
+                                <input type="checkbox" id="<?php echo esc_attr(self::KEEP); ?>" name="<?php echo esc_attr(self::KEEP); ?>" value="1" <?php checked((bool) get_option(self::KEEP)); ?>>
+                                <?php esc_html_e('Keep the model and rules when the plugin is deleted', 'zw-koppen'); ?>
+                            </label>
+                        </td>
+                    </tr>
                 </table>
                 <p><?php esc_html_e('Leave a field empty to use the default rules. The prompt always asks for a place name in headlines and summaries.', 'zw-koppen'); ?></p>
                 <?php submit_button(); ?>

@@ -4,37 +4,31 @@ WordPress plugin that suggests headlines and summaries for posts in the block ed
 
 ## How it works
 
-In the block editor, posts get a "Headline suggestions" sidebar. Open it with the light bulb in the top toolbar, or from ⋮ → Panels. It has two buttons:
+Open a post and click the light bulb in the top toolbar, or open it from the three-dot menu under Panels. The sidebar has a panel for headlines and one for summaries, each with a button. You get up to five headlines or three summaries. Pick one and it becomes the title or the excerpt. It is saved with the post.
 
-- Suggest headlines: five headlines. A click on one makes it the post title.
-- Suggest summaries: three summaries. A click on one puts it in the excerpt field.
+The plugin sends the title, the text and the regions as they are in the editor, so unsaved changes count. The model gets at most 12,000 characters of text.
 
-The plugin sends the title, the text and the region as they are in the editor, saved or not. A click only changes the field in the editor. It is saved with the post, or by an autosave.
+The prompt asks for a place in every headline and summary. It uses the Yoast primary region, or else the first picked region. Without a region the model takes a place from the text, or the place in West-Brabant the news is most about. The plugin does not check the answer, so read it before you use it.
 
-The prompt asks for a place in every headline and summary; the plugin does not check it, so editors do. The place is the Yoast primary region if it is picked, otherwise the first picked region. Both come from the editor, saved or not. Without a region the model takes the place from the text, or picks the place in West-Brabant the news is most about.
-
-The request goes through the WordPress AI Client to the provider set up under Settings → Connectors. The panel calls the `zw-koppen/suggest` ability through the Abilities API REST route. Anyone who can edit the post can use it.
+Anyone who can edit the post can use the sidebar. It only shows on posts, and not when AI is switched off for the site (`wp_supports_ai`).
 
 ## Settings
 
-Settings → Headline suggestions, for administrators:
+Administrators can pick a model under Settings > Headline suggestions. Automatic asks for `claude-sonnet-5-6` and then `gpt-6.2-sol`. A model you pick yourself is tried first, with those two behind it.
 
-- Model: Automatic, or a model from the providers under Settings → Connectors. Automatic asks for Claude Sonnet 5.6, then `gpt-6.2-sol`. If the chosen model is no longer available, WordPress picks another one.
-- Headline rules and summary rules: the style rules in the prompt, in Dutch. Empty a field to go back to the default rules.
+The same page has the style rules for headlines and summaries, in Dutch. The plugin ships plain default rules. Empty a field and save to get them back. Deleting the plugin removes these settings.
 
 ## Requirements
 
 - WordPress 7.2 or higher
 - PHP 8.4 or higher
-- An AI provider for text under Settings → Connectors, for example the OpenAI or Anthropic provider plugin with a key
+- An AI provider under Settings > Connectors with a text model that can answer in JSON, for example the OpenAI or Anthropic provider plugin with a key
 
 ## Installation
 
 1. Download the latest release from [GitHub Releases](https://github.com/oszuidwest/zw-koppen/releases)
-2. Upload the ZIP file via WordPress Admin → Plugins → Add New → Upload Plugin
+2. Upload the ZIP file via WordPress Admin > Plugins > Add New > Upload Plugin
 3. Activate the plugin
-
-When AI is switched off for the site (`wp_supports_ai`), the panel does not show.
 
 ## Development
 
@@ -43,11 +37,13 @@ composer install
 composer quality   # PHPCS and PHPStan
 
 npm ci
-npm run env:start  # WordPress 7.2 with the OpenAI provider in wp-env
+npm run env:start  # WordPress 7.2 with the OpenAI provider, on port 8893
 npm run env:composer
-npm run test:php   # Integration tests
+npm run test:php   # Integration tests, with the OpenAI API faked
 npm run pot        # Regenerate languages/zw-koppen.pot
 ```
+
+The sidebar is `assets/editor.js`, plain JavaScript without a build step. It runs the `zw-koppen/suggest` ability through the Abilities API.
 
 Update `languages/zw-koppen-nl_NL.po` after `npm run pot`. The release workflow builds the `.mo` file.
 

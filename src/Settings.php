@@ -44,7 +44,7 @@ final class Settings
     }
 
     /**
-     * Add Settings → Headline suggestions.
+     * Add Settings > Headline suggestions.
      */
     public static function addPage(): void
     {
@@ -98,8 +98,8 @@ final class Settings
                                 <?php
                                 printf(
                                     /* translators: %s: link to the Connectors screen */
-                                    esc_html__('Automatic uses Claude Sonnet or gpt-6.2-sol. The list shows the models of the AI providers under %s. If the chosen model is no longer available, WordPress picks another one.', 'zw-koppen'),
-                                    '<a href="' . esc_url(admin_url('options-connectors.php')) . '">' . esc_html__('Settings → Connectors', 'zw-koppen') . '</a>'
+                                    esc_html__('Automatic asks for Claude Sonnet, then gpt-6.2-sol. You can pick from the models of the AI providers under %s. If your model is gone, Automatic takes over.', 'zw-koppen'),
+                                    '<a href="' . esc_url(admin_url('options-connectors.php')) . '">' . esc_html__('Settings > Connectors', 'zw-koppen') . '</a>'
                                 );
                                 ?>
                             </p>
@@ -112,7 +112,7 @@ final class Settings
                         </tr>
                     <?php endforeach; ?>
                 </table>
-                <p><?php esc_html_e('Empty a field to go back to the default rules. Whatever the rules say, the prompt asks for a place in every headline and summary.', 'zw-koppen'); ?></p>
+                <p><?php esc_html_e('Leave a field empty to use the default rules. The prompt always asks for a place name in headlines and summaries.', 'zw-koppen'); ?></p>
                 <?php submit_button(); ?>
             </form>
         </div>
@@ -138,11 +138,13 @@ final class Settings
             true
         );
         wp_localize_script('zw-koppen-editor', 'zwKoppen', [
-            'panel'     => __('Headline suggestions', 'zw-koppen'),
-            'headlines' => __('Suggest headlines', 'zw-koppen'),
-            'summaries' => __('Suggest summaries', 'zw-koppen'),
-            'help'      => __('Click a suggestion to use it.', 'zw-koppen'),
-            'error'     => __('Something went wrong. Try again.', 'zw-koppen'),
+            'panel'          => __('Headline suggestions', 'zw-koppen'),
+            'headlinesTitle' => __('Headlines', 'zw-koppen'),
+            'summariesTitle' => __('Summaries', 'zw-koppen'),
+            'headlines'      => __('Suggest headlines', 'zw-koppen'),
+            'summaries'      => __('Suggest summaries', 'zw-koppen'),
+            'help'           => __('Pick a suggestion to use it.', 'zw-koppen'),
+            'error'          => __('Something went wrong. Try again.', 'zw-koppen'),
         ]);
     }
 

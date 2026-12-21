@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-21T20:12:31+00:00\n"
-"Project-Id-Version: ZuidWest Koppen 0.0.1\n"
+"POT-Creation-Date: 2026-12-21T20:44:59+00:00\n"
+"Project-Id-Version: ZuidWest Koppen 0.0.2\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
 "X-Domain: zw-koppen\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the plugin
 #: zw-koppen.php:5
-msgid "Suggests headlines and summaries for posts in the block editor, made by AI."
+msgid "AI suggests headlines and summaries for posts in the block editor."
 msgstr ""
 
 #. Author of the plugin
@@ -39,7 +39,7 @@ msgid "Suggest headlines or summaries"
 msgstr ""
 
 #: src/Generator.php:44
-msgid "Suggests headlines or summaries for a post from its unsaved title, text and regions."
+msgid "Suggests headlines or summaries from the title, text and regions in the editor."
 msgstr ""
 
 #: src/Generator.php:80
@@ -74,29 +74,37 @@ msgstr ""
 #. translators: %s: link to the Connectors screen
 #: src/Settings.php:101
 #, php-format
-msgid "Automatic uses Claude Sonnet or gpt-6.2-sol. The list shows the models of the AI providers under %s. If the chosen model is no longer available, WordPress picks another one."
+msgid "Automatic asks for Claude Sonnet, then gpt-6.2-sol. You can pick from the models of the AI providers under %s. If your model is gone, Automatic takes over."
 msgstr ""
 
 #: src/Settings.php:102
-msgid "Settings → Connectors"
+msgid "Settings > Connectors"
 msgstr ""
 
 #: src/Settings.php:115
-msgid "Empty a field to go back to the default rules. Whatever the rules say, the prompt asks for a place in every headline and summary."
+msgid "Leave a field empty to use the default rules. The prompt always asks for a place name in headlines and summaries."
 msgstr ""
 
 #: src/Settings.php:142
-msgid "Suggest headlines"
+msgid "Headlines"
 msgstr ""
 
 #: src/Settings.php:143
-msgid "Suggest summaries"
+msgid "Summaries"
 msgstr ""
 
 #: src/Settings.php:144
-msgid "Click a suggestion to use it."
+msgid "Suggest headlines"
 msgstr ""
 
 #: src/Settings.php:145
+msgid "Suggest summaries"
+msgstr ""
+
+#: src/Settings.php:146
+msgid "Pick a suggestion to use it."
+msgstr ""
+
+#: src/Settings.php:147
 msgid "Something went wrong. Try again."
 msgstr ""

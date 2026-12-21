@@ -10,7 +10,7 @@ declare(strict_types=1);
 namespace ZWKoppen;
 
 /**
- * Uses the AI provider set up under Settings → Connectors.
+ * Uses the AI provider set up under Settings > Connectors.
  */
 final class Generator
 {
@@ -41,7 +41,7 @@ final class Generator
     {
         wp_register_ability(self::ABILITY, [
             'label'               => __('Suggest headlines or summaries', 'zw-koppen'),
-            'description'         => __('Suggests headlines or summaries for a post from its unsaved title, text and regions.', 'zw-koppen'),
+            'description'         => __('Suggests headlines or summaries from the title, text and regions in the editor.', 'zw-koppen'),
             'category'            => 'content',
             'input_schema'        => [
                 'type'                 => 'object',

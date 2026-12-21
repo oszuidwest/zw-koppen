@@ -1,0 +1,120 @@
+# Copyright (C) 2026 Streekomroep ZuidWest
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ZuidWest Koppen 0.0.1\n"
+"Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
+"POT-Creation-Date: 2026-12-21T19:01:18+00:00\n"
+"PO-Revision-Date: 2026-12-21T18:48:27+00:00\n"
+"Last-Translator: Streekomroep ZuidWest\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: zw-koppen\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: zw-koppen.php:3
+msgid "ZuidWest Koppen"
+msgstr "ZuidWest Koppen"
+
+#. Plugin URI of the plugin
+#: zw-koppen.php:4
+msgid "https://github.com/oszuidwest/zw-koppen"
+msgstr "https://github.com/oszuidwest/zw-koppen"
+
+#. Description of the plugin
+#: zw-koppen.php:5
+msgid ""
+"Suggests headlines and summaries for posts in the block editor, made by AI."
+msgstr ""
+"Stelt in de blok-editor koppen en samenvattingen voor berichten voor, "
+"gemaakt met AI."
+
+#. Author of the plugin
+#: zw-koppen.php:9
+msgid "Streekomroep ZuidWest"
+msgstr "Streekomroep ZuidWest"
+
+#: src/Generator.php:43
+msgid "Suggest headlines or summaries"
+msgstr "Koppen of samenvattingen voorstellen"
+
+#: src/Generator.php:44
+msgid ""
+"Suggests headlines or summaries for a post from its unsaved title, text and "
+"regions."
+msgstr ""
+"Stelt koppen of samenvattingen voor een bericht voor op basis van de niet-"
+"opgeslagen titel, tekst en regio's."
+
+#: src/Generator.php:77
+msgid "Write the article first."
+msgstr "Schrijf eerst het artikel."
+
+#: src/Generator.php:114
+msgid "The AI model gave no usable suggestions. Try again."
+msgstr "Het AI-model gaf geen bruikbare suggesties. Probeer het opnieuw."
+
+#: src/Settings.php:51 src/Settings.php:145
+msgid "Headline suggestions"
+msgstr "Koppensuggesties"
+
+#: src/Settings.php:78
+msgid "Headline rules"
+msgstr "Regels voor koppen"
+
+#: src/Settings.php:78
+msgid "Summary rules"
+msgstr "Regels voor samenvattingen"
+
+#: src/Settings.php:86
+msgid "Model"
+msgstr "Model"
+
+#: src/Settings.php:89
+msgid "Automatic"
+msgstr "Automatisch"
+
+#. translators: %s: link to the Connectors screen
+#: src/Settings.php:105
+#, php-format
+msgid ""
+"Automatic uses Claude Sonnet or gpt-6.2-sol. The list shows the models of "
+"the AI providers under %s. If the chosen model is no longer available, "
+"WordPress picks another one."
+msgstr ""
+"Automatisch gebruikt Claude Sonnet of gpt-6.2-sol. De lijst toont de "
+"modellen van de AI-aanbieders onder %s. Is het gekozen model niet meer "
+"beschikbaar, dan kiest WordPress een ander."
+
+#: src/Settings.php:106
+msgid "Settings → Connectors"
+msgstr "Instellingen → Connectoren"
+
+#: src/Settings.php:119
+msgid ""
+"Empty a field to go back to the default rules. Whatever the rules say, the "
+"prompt asks for a place in every headline and summary."
+msgstr ""
+"Maak een veld leeg om terug te gaan naar de standaardregels. Wat de regels "
+"ook zeggen, de prompt vraagt in elke kop en samenvatting om een plaats."
+
+#: src/Settings.php:146
+msgid "Suggest headlines"
+msgstr "Koppen voorstellen"
+
+#: src/Settings.php:147
+msgid "Suggest summaries"
+msgstr "Samenvattingen voorstellen"
+
+#: src/Settings.php:148
+msgid "Click a suggestion to use it."
+msgstr "Klik op een suggestie om die te gebruiken."
+
+#: src/Settings.php:149
+msgid "Something went wrong. Try again."
+msgstr "Er ging iets mis. Probeer het opnieuw."

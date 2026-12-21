@@ -8,7 +8,7 @@ Open a post and click the light bulb in the top toolbar, or open it from the thr
 
 The plugin sends the title, the text and the regions as they are in the editor, so unsaved changes count. The model gets at most 12,000 characters of text.
 
-The prompt asks for a place in every headline and summary. It uses the Yoast primary region, or else the first picked region. Without a region the model takes a place from the text, or the place in West-Brabant the news is most about. The plugin does not check the place, so read the suggestion before you use it.
+The prompt asks for a place in every headline and summary. It uses the Yoast primary region if it is picked, otherwise the first picked region. Without a region the model takes a place from the text, or the place in West-Brabant the news is most about. The plugin does not check the place, so read the suggestion before you use it.
 
 Anyone who can edit the post can use the sidebar. It only shows on posts, and not when AI is switched off for the site (`wp_supports_ai`).
 

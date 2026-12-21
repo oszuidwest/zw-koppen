@@ -92,8 +92,8 @@ msgstr ""
 "beschikbaar, dan kiest WordPress een ander."
 
 #: src/Settings.php:102
-msgid "Settings → Connectors"
-msgstr "Instellingen → Connectoren"
+msgid "Settings > Connectors"
+msgstr "Instellingen > Connectoren"
 
 #: src/Settings.php:115
 msgid ""

@@ -10,7 +10,7 @@ declare(strict_types=1);
 namespace ZWKoppen;
 
 /**
- * Uses the AI provider set up under Settings → Connectors.
+ * Uses the AI provider set up under Settings > Connectors.
  */
 final class Generator
 {

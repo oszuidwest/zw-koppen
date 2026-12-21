@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ZuidWest Koppen 0.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
-"POT-Creation-Date: 2026-12-21T20:43:56+00:00\n"
+"POT-Creation-Date: 2026-12-21T20:44:59+00:00\n"
 "PO-Revision-Date: 2026-12-21T18:48:27+00:00\n"
 "Last-Translator: Streekomroep ZuidWest\n"
 "Language-Team: Dutch\n"
@@ -29,7 +29,8 @@ msgstr "https://github.com/oszuidwest/zw-koppen"
 #. Description of the plugin
 #: zw-koppen.php:5
 msgid "AI suggests headlines and summaries for posts in the block editor."
-msgstr "AI stelt in de blokeditor koppen en samenvattingen voor berichten voor."
+msgstr ""
+"AI stelt in de blokeditor koppen en samenvattingen voor berichten voor."
 
 #. Author of the plugin
 #: zw-koppen.php:9
@@ -44,7 +45,9 @@ msgstr "Koppen of samenvattingen voorstellen"
 msgid ""
 "Suggests headlines or summaries from the title, text and regions in the "
 "editor."
-msgstr "Stelt koppen of samenvattingen voor op basis van de titel, tekst en regio's in de editor."
+msgstr ""
+"Stelt koppen of samenvattingen voor op basis van de titel, tekst en regio's "
+"in de editor."
 
 #: src/Generator.php:80
 msgid "Write the article first."
@@ -78,9 +81,10 @@ msgstr "Automatisch"
 #: src/Settings.php:101
 #, php-format
 msgid ""
-"Automatic uses Claude Sonnet, or gpt-6.2-sol. You can pick from the models "
-"of the AI providers under %s. If your model is gone, Automatic takes over."
-msgstr "Automatisch gebruikt Claude Sonnet, of gpt-6.2-sol. Je kunt kiezen uit de modellen van de AI-aanbieders onder %s. Is je model verdwenen, dan neemt Automatisch het over."
+"Automatic asks for Claude Sonnet, then gpt-6.2-sol. You can pick from the "
+"models of the AI providers under %s. If your model is gone, Automatic takes "
+"over."
+msgstr "Automatisch vraagt om Claude Sonnet, daarna gpt-6.2-sol. Je kunt kiezen uit de modellen van de AI-aanbieders onder %s. Is je model verdwenen, dan neemt Automatisch het over."
 
 #: src/Settings.php:102
 msgid "Settings > Connectors"
@@ -90,7 +94,9 @@ msgstr "Instellingen > Connectoren"
 msgid ""
 "Leave a field empty to use the default rules. The prompt always asks for a "
 "place name in headlines and summaries."
-msgstr "Laat een veld leeg voor de standaardregels. De prompt vraagt altijd om een plaatsnaam in koppen en samenvattingen."
+msgstr ""
+"Laat een veld leeg voor de standaardregels. De prompt vraagt altijd om een "
+"plaatsnaam in koppen en samenvattingen."
 
 #: src/Settings.php:142
 msgid "Headlines"
@@ -115,35 +121,3 @@ msgstr "Kies een suggestie om die te gebruiken."
 #: src/Settings.php:147
 msgid "Something went wrong. Try again."
 msgstr "Er ging iets mis. Probeer het opnieuw."
-
-#~ msgid ""
-#~ "Suggests headlines and summaries for posts in the block editor, made by "
-#~ "AI."
-#~ msgstr ""
-#~ "Stelt in de blok-editor koppen en samenvattingen voor berichten voor, "
-#~ "gemaakt met AI."
-
-#~ msgid ""
-#~ "Suggests headlines or summaries for a post from its unsaved title, text "
-#~ "and regions."
-#~ msgstr ""
-#~ "Stelt koppen of samenvattingen voor een bericht voor op basis van de niet-"
-#~ "opgeslagen titel, tekst en regio's."
-
-#, php-format
-#~ msgid ""
-#~ "Automatic uses Claude Sonnet or gpt-6.2-sol. The list shows the models of "
-#~ "the AI providers under %s. If the chosen model is no longer available, "
-#~ "WordPress picks another one."
-#~ msgstr ""
-#~ "Automatisch gebruikt Claude Sonnet of gpt-6.2-sol. De lijst toont de "
-#~ "modellen van de AI-aanbieders onder %s. Is het gekozen model niet meer "
-#~ "beschikbaar, dan kiest WordPress een ander."
-
-#~ msgid ""
-#~ "Empty a field to go back to the default rules. Whatever the rules say, "
-#~ "the prompt asks for a place in every headline and summary."
-#~ msgstr ""
-#~ "Maak een veld leeg om terug te gaan naar de standaardregels. Wat de "
-#~ "regels ook zeggen, de prompt vraagt in elke kop en samenvatting om een "
-#~ "plaats."

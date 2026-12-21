@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-21T20:43:56+00:00\n"
+"POT-Creation-Date: 2026-12-21T20:44:59+00:00\n"
 "Project-Id-Version: ZuidWest Koppen 0.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
 "X-Domain: zw-koppen\n"
@@ -74,7 +74,7 @@ msgstr ""
 #. translators: %s: link to the Connectors screen
 #: src/Settings.php:101
 #, php-format
-msgid "Automatic uses Claude Sonnet, or gpt-6.2-sol. You can pick from the models of the AI providers under %s. If your model is gone, Automatic takes over."
+msgid "Automatic asks for Claude Sonnet, then gpt-6.2-sol. You can pick from the models of the AI providers under %s. If your model is gone, Automatic takes over."
 msgstr ""
 
 #: src/Settings.php:102

@@ -98,7 +98,7 @@ final class Settings
                                 <?php
                                 printf(
                                     /* translators: %s: link to the Connectors screen */
-                                    esc_html__('Automatic uses Claude Sonnet, or gpt-6.2-sol. You can pick from the models of the AI providers under %s. If your model is gone, Automatic takes over.', 'zw-koppen'),
+                                    esc_html__('Automatic asks for Claude Sonnet, then gpt-6.2-sol. You can pick from the models of the AI providers under %s. If your model is gone, Automatic takes over.', 'zw-koppen'),
                                     '<a href="' . esc_url(admin_url('options-connectors.php')) . '">' . esc_html__('Settings > Connectors', 'zw-koppen') . '</a>'
                                 );
                                 ?>

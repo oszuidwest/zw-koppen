@@ -23,6 +23,6 @@ final class UninstallTest extends \WP_UnitTestCase
         update_option('zw_koppen_keep_settings', false);
         include dirname(__DIR__, 2) . '/uninstall.php';
         $this->assertFalse(get_option('zw_koppen_headline_rules'));
-        $this->assertFalse(get_option('zw_koppen_keep_settings'));
+        $this->assertNull(get_option('zw_koppen_keep_settings', null));
     }
 }

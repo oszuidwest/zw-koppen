@@ -108,13 +108,16 @@
 
 	wp.plugins.registerPlugin( 'zw-koppen', { icon, render: Suggestions } );
 
-	// With the setting on, the light bulb is pinned again for editors who unpinned it before.
+	// With the setting on, the light bulb is pinned again for editors who unpinned it before,
+	// now and whenever the saved preferences change.
 	if ( strings.pinned ) {
 		const item = 'zw-koppen/zw-koppen'; // Plugin name, then sidebar name.
-		subscribe( () => {
+		const pin = () => {
 			if ( ! select( 'core/interface' ).isItemPinned( 'core', item ) ) {
 				dispatch( 'core/interface' ).pinItem( 'core', item );
 			}
-		}, 'core/preferences' );
+		};
+		pin();
+		subscribe( pin, 'core/preferences' );
 	}
 } )( window.wp, window.zwKoppen );

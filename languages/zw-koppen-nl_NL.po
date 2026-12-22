@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ZuidWest Koppen 0.0.2\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
-"POT-Creation-Date: 2026-12-21T20:44:59+00:00\n"
+"POT-Creation-Date: 2026-12-22T00:01:47+00:00\n"
 "PO-Revision-Date: 2026-12-21T18:48:27+00:00\n"
 "Last-Translator: Streekomroep ZuidWest\n"
 "Language-Team: Dutch\n"
@@ -57,28 +57,28 @@ msgstr "Schrijf eerst het artikel."
 msgid "The AI model gave no usable suggestions. Try again."
 msgstr "Het AI-model gaf geen bruikbare suggesties. Probeer het opnieuw."
 
-#: src/Settings.php:51 src/Settings.php:141
+#: src/Settings.php:54 src/Settings.php:152
 msgid "Headline suggestions"
 msgstr "Koppensuggesties"
 
-#: src/Settings.php:74
+#: src/Settings.php:78
 msgid "Headline rules"
 msgstr "Regels voor koppen"
 
-#: src/Settings.php:74
+#: src/Settings.php:78
 msgid "Summary rules"
 msgstr "Regels voor samenvattingen"
 
-#: src/Settings.php:82
+#: src/Settings.php:86
 msgid "Model"
 msgstr "Model"
 
-#: src/Settings.php:85
+#: src/Settings.php:89
 msgid "Automatic"
 msgstr "Automatisch"
 
 #. translators: %s: link to the Connectors screen
-#: src/Settings.php:101
+#: src/Settings.php:105
 #, php-format
 msgid ""
 "Automatic asks for Claude Sonnet, then gpt-6.2-sol. You can pick from the "
@@ -89,11 +89,23 @@ msgstr ""
 "de modellen van de AI-aanbieders onder %s. Is je model verdwenen, dan neemt "
 "Automatisch het over."
 
-#: src/Settings.php:102
+#: src/Settings.php:106
 msgid "Settings > Connectors"
 msgstr "Instellingen > Connectoren"
 
+#: src/Settings.php:113
+msgid "Toolbar"
+msgstr "Werkbalk"
+
 #: src/Settings.php:115
+msgid "Always show the light bulb in the editor toolbar"
+msgstr "Het lampje altijd in de werkbalk van de editor tonen"
+
+#: src/Settings.php:116
+msgid "Editors can no longer remove it with Unpin from toolbar."
+msgstr "Redacteuren kunnen het dan niet meer weghalen met Losmaken van toolbar."
+
+#: src/Settings.php:126
 msgid ""
 "Leave a field empty to use the default rules. The prompt always asks for a "
 "place name in headlines and summaries."
@@ -101,26 +113,26 @@ msgstr ""
 "Laat een veld leeg voor de standaardregels. De prompt vraagt altijd om een "
 "plaatsnaam in koppen en samenvattingen."
 
-#: src/Settings.php:142
+#: src/Settings.php:153
 msgid "Headlines"
 msgstr "Koppen"
 
-#: src/Settings.php:143
+#: src/Settings.php:154
 msgid "Summaries"
 msgstr "Samenvattingen"
 
-#: src/Settings.php:144
+#: src/Settings.php:155
 msgid "Suggest headlines"
 msgstr "Koppen voorstellen"
 
-#: src/Settings.php:145
+#: src/Settings.php:156
 msgid "Suggest summaries"
 msgstr "Samenvattingen voorstellen"
 
-#: src/Settings.php:146
+#: src/Settings.php:157
 msgid "Pick a suggestion to use it."
 msgstr "Kies een suggestie om die te gebruiken."
 
-#: src/Settings.php:147
+#: src/Settings.php:158
 msgid "Something went wrong. Try again."
 msgstr "Er ging iets mis. Probeer het opnieuw."

@@ -102,4 +102,13 @@
 	}
 
 	wp.plugins.registerPlugin( 'zw-koppen', { icon, render: Suggestions } );
+
+	// With the setting on, the light bulb comes back as soon as someone unpins it.
+	if ( strings.pinned ) {
+		wp.data.subscribe( () => {
+			if ( ! select( 'core/interface' ).isItemPinned( 'core', 'zw-koppen/zw-koppen' ) ) {
+				wp.data.dispatch( 'core/interface' ).pinItem( 'core', 'zw-koppen/zw-koppen' );
+			}
+		}, 'core/preferences' );
+	}
 } )( window.wp, window.zwKoppen );

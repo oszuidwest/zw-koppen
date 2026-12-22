@@ -63,7 +63,7 @@ final class Settings
         foreach (self::RULES as $option) {
             register_setting(self::PAGE, $option, ['sanitize_callback' => 'sanitize_textarea_field']);
         }
-        register_setting(self::PAGE, self::KEEP, ['type' => 'boolean', 'sanitize_callback' => 'rest_sanitize_boolean']);
+        register_setting(self::PAGE, self::KEEP, ['sanitize_callback' => 'rest_sanitize_boolean']);
     }
 
     /**
@@ -118,8 +118,8 @@ final class Settings
                     <tr>
                         <th scope="row"><?php esc_html_e('Delete plugin', 'zw-koppen'); ?></th>
                         <td>
-                            <label for="<?php echo esc_attr(self::KEEP); ?>">
-                                <input type="checkbox" id="<?php echo esc_attr(self::KEEP); ?>" name="<?php echo esc_attr(self::KEEP); ?>" value="1" <?php checked((bool) get_option(self::KEEP)); ?>>
+                            <label>
+                                <input type="checkbox" name="<?php echo esc_attr(self::KEEP); ?>" value="1" <?php checked((bool) get_option(self::KEEP)); ?>>
                                 <?php esc_html_e('Keep the model and rules when the plugin is deleted', 'zw-koppen'); ?>
                             </label>
                         </td>

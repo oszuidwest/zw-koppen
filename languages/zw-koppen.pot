@@ -90,7 +90,7 @@ msgid "Always show the light bulb in the editor toolbar"
 msgstr ""
 
 #: src/Settings.php:120
-msgid "Editors can then no longer unpin it."
+msgid "Editors can then no longer unpin it. A change applies the next time the editor opens."
 msgstr ""
 
 #: src/Settings.php:130

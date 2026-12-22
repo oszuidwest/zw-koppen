@@ -102,8 +102,8 @@ msgid "Always show the light bulb in the editor toolbar"
 msgstr "Het lampje altijd in de werkbalk van de editor tonen"
 
 #: src/Settings.php:120
-msgid "Editors can then no longer unpin it."
-msgstr "Redacteuren kunnen het dan niet meer losmaken."
+msgid "Editors can then no longer unpin it. A change applies the next time the editor opens."
+msgstr "Redacteuren kunnen het dan niet meer losmaken. Een wijziging geldt vanaf de volgende keer dat de editor opent."
 
 #: src/Settings.php:130
 msgid "Delete plugin"

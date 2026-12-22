@@ -117,7 +117,7 @@ final class Settings
                         <th scope="row"><?php esc_html_e('Toolbar', 'zw-koppen'); ?></th>
                         <td>
                             <label><input type="checkbox" name="<?php echo esc_attr(self::PINNED); ?>" value="1" <?php checked((bool) get_option(self::PINNED)); ?>> <?php esc_html_e('Always show the light bulb in the editor toolbar', 'zw-koppen'); ?></label>
-                            <p class="description"><?php esc_html_e('Editors can then no longer unpin it.', 'zw-koppen'); ?></p>
+                            <p class="description"><?php esc_html_e('Editors can then no longer unpin it. A change applies the next time the editor opens.', 'zw-koppen'); ?></p>
                         </td>
                     </tr>
                     <?php foreach (self::RULES as $type => $option) : ?>

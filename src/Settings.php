@@ -23,6 +23,9 @@ final class Settings
     /** `provider:model`, or empty for automatic. */
     public const MODEL = 'zw_koppen_model';
 
+    /** Whether editors always get the light bulb in the editor toolbar. */
+    public const PINNED = 'zw_koppen_pinned';
+
     public const RULES = ['headlines' => 'zw_koppen_headline_rules', 'summaries' => 'zw_koppen_summary_rules'];
 
     /** When set, uninstall.php leaves the settings in place. */
@@ -60,6 +63,7 @@ final class Settings
     public static function register(): void
     {
         register_setting(self::PAGE, self::MODEL, ['sanitize_callback' => 'sanitize_text_field']);
+        register_setting(self::PAGE, self::PINNED, ['sanitize_callback' => 'rest_sanitize_boolean']);
         foreach (self::RULES as $option) {
             register_setting(self::PAGE, $option, ['sanitize_callback' => 'sanitize_textarea_field']);
         }
@@ -107,6 +111,13 @@ final class Settings
                                 );
                                 ?>
                             </p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><?php esc_html_e('Toolbar', 'zw-koppen'); ?></th>
+                        <td>
+                            <label><input type="checkbox" name="<?php echo esc_attr(self::PINNED); ?>" value="1" <?php checked((bool) get_option(self::PINNED)); ?>> <?php esc_html_e('Always show the light bulb in the editor toolbar', 'zw-koppen'); ?></label>
+                            <p class="description"><?php esc_html_e('Editors can then no longer unpin it.', 'zw-koppen'); ?></p>
                         </td>
                     </tr>
                     <?php foreach (self::RULES as $type => $option) : ?>
@@ -158,6 +169,7 @@ final class Settings
             'summaries'      => __('Suggest summaries', 'zw-koppen'),
             'help'           => __('Pick a suggestion to use it.', 'zw-koppen'),
             'error'          => __('Something went wrong. Try again.', 'zw-koppen'),
+            'pinned'         => (bool) get_option(self::PINNED),
         ]);
     }
 

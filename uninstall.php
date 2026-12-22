@@ -14,6 +14,7 @@ if (get_option('zw_koppen_keep_settings')) {
 }
 
 delete_option('zw_koppen_model');
+delete_option('zw_koppen_pinned');
 delete_option('zw_koppen_headline_rules');
 delete_option('zw_koppen_summary_rules');
 delete_option('zw_koppen_keep_settings');

@@ -18,6 +18,7 @@ final class UninstallTest extends \WP_UnitTestCase
         defined('WP_UNINSTALL_PLUGIN') || define('WP_UNINSTALL_PLUGIN', 'zw-koppen/zw-koppen.php');
         $settings = [
             Settings::MODEL              => 'openai:gpt-4.1',
+            Settings::PINNED             => '1',
             Settings::RULES['headlines'] => '- Eigen kopregel.',
             Settings::RULES['summaries'] => '- Eigen samenvattingsregel.',
         ];

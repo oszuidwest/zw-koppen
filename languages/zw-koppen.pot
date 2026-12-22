@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-21T23:42:40+00:00\n"
+"POT-Creation-Date: 2026-12-22T09:14:41+00:00\n"
 "Project-Id-Version: ZuidWest Koppen 0.0.3\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
 "X-Domain: zw-koppen\n"
@@ -50,69 +50,81 @@ msgstr ""
 msgid "The AI model gave no usable suggestions. Try again."
 msgstr ""
 
-#: src/Settings.php:54
-#: src/Settings.php:154
+#: src/Settings.php:57
+#: src/Settings.php:165
 msgid "Headline suggestions"
 msgstr ""
 
-#: src/Settings.php:78
+#: src/Settings.php:82
 msgid "Headline rules"
 msgstr ""
 
-#: src/Settings.php:78
+#: src/Settings.php:82
 msgid "Summary rules"
 msgstr ""
 
-#: src/Settings.php:86
+#: src/Settings.php:90
 msgid "Model"
 msgstr ""
 
-#: src/Settings.php:89
+#: src/Settings.php:93
 msgid "Automatic"
 msgstr ""
 
 #. translators: %s: link to the Connectors screen
-#: src/Settings.php:105
+#: src/Settings.php:109
 #, php-format
 msgid "Automatic asks for Claude Sonnet, then gpt-6.2-sol. You can pick from the models of the AI providers under %s. If your model is gone, Automatic takes over."
 msgstr ""
 
-#: src/Settings.php:106
+#: src/Settings.php:110
 msgid "Settings > Connectors"
 msgstr ""
 
+#: src/Settings.php:117
+msgid "Toolbar"
+msgstr ""
+
 #: src/Settings.php:119
+msgid "Always show the light bulb in the editor toolbar"
+msgstr ""
+
+#: src/Settings.php:120
+msgid "Editors can then no longer unpin it."
+msgstr ""
+
+#: src/Settings.php:130
 msgid "Delete plugin"
 msgstr ""
 
-#: src/Settings.php:123
+#: src/Settings.php:134
 msgid "Keep the model and rules when the plugin is deleted"
 msgstr ""
 
-#: src/Settings.php:128
+#: src/Settings.php:139
 msgid "Leave a field empty to use the default rules. The prompt always asks for a place name in headlines and summaries."
 msgstr ""
 
-#: src/Settings.php:155
+#: src/Settings.php:166
 msgid "Headlines"
 msgstr ""
 
-#: src/Settings.php:156
+#: src/Settings.php:167
 msgid "Summaries"
 msgstr ""
 
-#: src/Settings.php:157
+#: src/Settings.php:168
 msgid "Suggest headlines"
 msgstr ""
 
-#: src/Settings.php:158
+#: src/Settings.php:169
 msgid "Suggest summaries"
 msgstr ""
 
-#: src/Settings.php:159
+#: src/Settings.php:170
 msgid "Pick a suggestion to use it."
 msgstr ""
 
-#: src/Settings.php:160
+#: src/Settings.php:171
 msgid "Something went wrong. Try again."
 msgstr ""

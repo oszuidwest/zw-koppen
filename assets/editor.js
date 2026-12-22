@@ -7,7 +7,7 @@
 
 	const { createElement: el, useState } = wp.element;
 	const { Button, Notice, PanelBody, RadioControl } = wp.components;
-	const { select, useDispatch, useSelect } = wp.data;
+	const { dispatch, select, subscribe, useDispatch, useSelect } = wp.data;
 	const { PluginSidebar, store: editorStore } = wp.editor;
 
 	// A light bulb, drawn like the WordPress icons.
@@ -96,18 +96,24 @@
 
 		return el(
 			PluginSidebar,
-			{ name: 'zw-koppen', title: strings.panel },
+			{
+				name: 'zw-koppen',
+				title: strings.panel,
+				// A header of its own leaves out the star that unpins the light bulb.
+				header: strings.pinned ? el( 'h2', { className: 'interface-complementary-area-header__title' }, strings.panel ) : undefined,
+			},
 			Object.keys( fields ).map( ( type ) => el( Section, { key: type, type, state, suggest } ) )
 		);
 	}
 
 	wp.plugins.registerPlugin( 'zw-koppen', { icon, render: Suggestions } );
 
-	// With the setting on, the light bulb comes back as soon as someone unpins it.
+	// With the setting on, the light bulb is pinned again for editors who unpinned it before.
 	if ( strings.pinned ) {
-		wp.data.subscribe( () => {
-			if ( ! select( 'core/interface' ).isItemPinned( 'core', 'zw-koppen/zw-koppen' ) ) {
-				wp.data.dispatch( 'core/interface' ).pinItem( 'core', 'zw-koppen/zw-koppen' );
+		const item = 'zw-koppen/zw-koppen'; // Plugin name, then sidebar name.
+		subscribe( () => {
+			if ( ! select( 'core/interface' ).isItemPinned( 'core', item ) ) {
+				dispatch( 'core/interface' ).pinItem( 'core', item );
 			}
 		}, 'core/preferences' );
 	}

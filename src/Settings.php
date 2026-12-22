@@ -60,7 +60,7 @@ final class Settings
     public static function register(): void
     {
         register_setting(self::PAGE, self::MODEL, ['sanitize_callback' => 'sanitize_text_field']);
-        register_setting(self::PAGE, self::PINNED, ['type' => 'boolean', 'sanitize_callback' => 'rest_sanitize_boolean']);
+        register_setting(self::PAGE, self::PINNED, ['sanitize_callback' => 'rest_sanitize_boolean']);
         foreach (self::RULES as $option) {
             register_setting(self::PAGE, $option, ['sanitize_callback' => 'sanitize_textarea_field']);
         }
@@ -113,7 +113,7 @@ final class Settings
                         <th scope="row"><?php esc_html_e('Toolbar', 'zw-koppen'); ?></th>
                         <td>
                             <label><input type="checkbox" name="<?php echo esc_attr(self::PINNED); ?>" value="1" <?php checked((bool) get_option(self::PINNED)); ?>> <?php esc_html_e('Always show the light bulb in the editor toolbar', 'zw-koppen'); ?></label>
-                            <p class="description"><?php esc_html_e('Editors can no longer remove it with Unpin from toolbar.', 'zw-koppen'); ?></p>
+                            <p class="description"><?php esc_html_e('Editors can then no longer unpin it.', 'zw-koppen'); ?></p>
                         </td>
                     </tr>
                     <?php foreach (self::RULES as $type => $option) : ?>

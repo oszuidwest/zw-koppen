@@ -16,7 +16,7 @@ Anyone who can edit the post can use the sidebar. It only shows on posts, and no
 
 Administrators can pick a model under Settings > Headline suggestions. Automatic asks for `claude-sonnet-5-6` and then `gpt-6.2-sol`. A model you pick yourself is tried first, with those two behind it.
 
-The same page can keep the light bulb in the toolbar for everyone, so it comes back when an editor unpins it. It also has the style rules for headlines and summaries, in Dutch. The plugin ships plain default rules. Empty a field and save to get them back. Deleting the plugin removes these settings.
+The same page can keep the light bulb in the toolbar for everyone, so editors can no longer unpin it. It also has the style rules for headlines and summaries, in Dutch. The plugin ships plain default rules. Empty a field and save to get them back. Deleting the plugin removes these settings.
 
 ## Requirements
 

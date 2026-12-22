@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-22T09:14:41+00:00\n"
+"POT-Creation-Date: 2026-12-22T09:21:20+00:00\n"
 "Project-Id-Version: ZuidWest Koppen 0.0.3\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
 "X-Domain: zw-koppen\n"
@@ -98,7 +98,7 @@ msgid "Delete plugin"
 msgstr ""
 
 #: src/Settings.php:134
-msgid "Keep the model and rules when the plugin is deleted"
+msgid "Keep all settings when the plugin is deleted"
 msgstr ""
 
 #: src/Settings.php:139

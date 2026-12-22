@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ZuidWest Koppen 0.0.3\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
-"POT-Creation-Date: 2026-12-22T09:14:41+00:00\n"
+"POT-Creation-Date: 2026-12-22T09:21:20+00:00\n"
 "PO-Revision-Date: 2026-12-21T18:48:27+00:00\n"
 "Last-Translator: Streekomroep ZuidWest\n"
 "Language-Team: Dutch\n"
@@ -110,8 +110,8 @@ msgid "Delete plugin"
 msgstr "Plugin verwijderen"
 
 #: src/Settings.php:134
-msgid "Keep the model and rules when the plugin is deleted"
-msgstr "Model en regels bewaren als de plugin wordt verwijderd"
+msgid "Keep all settings when the plugin is deleted"
+msgstr "Alle instellingen bewaren als de plugin wordt verwijderd"
 
 #: src/Settings.php:139
 msgid ""

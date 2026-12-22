@@ -131,7 +131,7 @@ final class Settings
                         <td>
                             <label>
                                 <input type="checkbox" name="<?php echo esc_attr(self::KEEP); ?>" value="1" <?php checked((bool) get_option(self::KEEP)); ?>>
-                                <?php esc_html_e('Keep the model and rules when the plugin is deleted', 'zw-koppen'); ?>
+                                <?php esc_html_e('Keep all settings when the plugin is deleted', 'zw-koppen'); ?>
                             </label>
                         </td>
                     </tr>

@@ -28,6 +28,7 @@ final class UninstallTest extends \WP_UnitTestCase
         foreach ($settings as $option => $value) {
             $this->assertSame($value, get_option($option));
         }
+        $this->assertTrue((bool) get_option('zw_koppen_keep_settings'));
 
         update_option('zw_koppen_keep_settings', false);
         include dirname(__DIR__, 2) . '/uninstall.php';

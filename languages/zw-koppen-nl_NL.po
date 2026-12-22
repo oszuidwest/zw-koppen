@@ -2,9 +2,9 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ZuidWest Koppen 0.0.2\n"
+"Project-Id-Version: ZuidWest Koppen 0.0.3\n"
 "Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-koppen/issues\n"
-"POT-Creation-Date: 2026-12-22T00:12:46+00:00\n"
+"POT-Creation-Date: 2026-12-22T09:21:20+00:00\n"
 "PO-Revision-Date: 2026-12-21T18:48:27+00:00\n"
 "Last-Translator: Streekomroep ZuidWest\n"
 "Language-Team: Dutch\n"
@@ -57,28 +57,28 @@ msgstr "Schrijf eerst het artikel."
 msgid "The AI model gave no usable suggestions. Try again."
 msgstr "Het AI-model gaf geen bruikbare suggesties. Probeer het opnieuw."
 
-#: src/Settings.php:54 src/Settings.php:152
+#: src/Settings.php:57 src/Settings.php:165
 msgid "Headline suggestions"
 msgstr "Koppensuggesties"
 
-#: src/Settings.php:78
+#: src/Settings.php:82
 msgid "Headline rules"
 msgstr "Regels voor koppen"
 
-#: src/Settings.php:78
+#: src/Settings.php:82
 msgid "Summary rules"
 msgstr "Regels voor samenvattingen"
 
-#: src/Settings.php:86
+#: src/Settings.php:90
 msgid "Model"
 msgstr "Model"
 
-#: src/Settings.php:89
+#: src/Settings.php:93
 msgid "Automatic"
 msgstr "Automatisch"
 
 #. translators: %s: link to the Connectors screen
-#: src/Settings.php:105
+#: src/Settings.php:109
 #, php-format
 msgid ""
 "Automatic asks for Claude Sonnet, then gpt-6.2-sol. You can pick from the "
@@ -89,23 +89,31 @@ msgstr ""
 "de modellen van de AI-aanbieders onder %s. Is je model verdwenen, dan neemt "
 "Automatisch het over."
 
-#: src/Settings.php:106
+#: src/Settings.php:110
 msgid "Settings > Connectors"
 msgstr "Instellingen > Connectoren"
 
-#: src/Settings.php:113
+#: src/Settings.php:117
 msgid "Toolbar"
 msgstr "Werkbalk"
 
-#: src/Settings.php:115
+#: src/Settings.php:119
 msgid "Always show the light bulb in the editor toolbar"
 msgstr "Het lampje altijd in de werkbalk van de editor tonen"
 
-#: src/Settings.php:116
+#: src/Settings.php:120
 msgid "Editors can then no longer unpin it."
 msgstr "Redacteuren kunnen het dan niet meer losmaken."
 
-#: src/Settings.php:126
+#: src/Settings.php:130
+msgid "Delete plugin"
+msgstr "Plugin verwijderen"
+
+#: src/Settings.php:134
+msgid "Keep all settings when the plugin is deleted"
+msgstr "Alle instellingen bewaren als de plugin wordt verwijderd"
+
+#: src/Settings.php:139
 msgid ""
 "Leave a field empty to use the default rules. The prompt always asks for a "
 "place name in headlines and summaries."
@@ -113,26 +121,26 @@ msgstr ""
 "Laat een veld leeg voor de standaardregels. De prompt vraagt altijd om een "
 "plaatsnaam in koppen en samenvattingen."
 
-#: src/Settings.php:153
+#: src/Settings.php:166
 msgid "Headlines"
 msgstr "Koppen"
 
-#: src/Settings.php:154
+#: src/Settings.php:167
 msgid "Summaries"
 msgstr "Samenvattingen"
 
-#: src/Settings.php:155
+#: src/Settings.php:168
 msgid "Suggest headlines"
 msgstr "Koppen voorstellen"
 
-#: src/Settings.php:156
+#: src/Settings.php:169
 msgid "Suggest summaries"
 msgstr "Samenvattingen voorstellen"
 
-#: src/Settings.php:157
+#: src/Settings.php:170
 msgid "Pick a suggestion to use it."
 msgstr "Kies een suggestie om die te gebruiken."
 
-#: src/Settings.php:158
+#: src/Settings.php:171
 msgid "Something went wrong. Try again."
 msgstr "Er ging iets mis. Probeer het opnieuw."
